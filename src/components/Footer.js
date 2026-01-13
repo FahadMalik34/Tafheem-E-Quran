@@ -1,8 +1,12 @@
+import { siteName } from '../data/siteData';
+
 const Footer = ({ whatsappLink }) => (
   <footer className="footer">
     <div className="footer-top">
       <div className="footer-brand">
-        <div className="logo">Tafheem-E-Quran</div>
+        <div className="logo">
+          <img src={`${process.env.PUBLIC_URL}/images/titallogo.jpeg`} alt={siteName} />
+        </div>
         <p className="subtle">Trusted online platform for learning the Holy Quran with understanding and devotion.</p>
         <div className="footer-social">
           <a href={whatsappLink} aria-label="WhatsApp" target="_blank" rel="noreferrer">
@@ -38,7 +42,7 @@ const Footer = ({ whatsappLink }) => (
       </div>
     </div>
     <div className="footer-bottom">
-      <span>Copyright © 2025 Tafheem-E-Quran. All rights reserved.</span>
+      <span>Copyright © 2025 {siteName}. All rights reserved.</span>
       <span>Bahawalpur, Punjab, Pakistan</span>
     </div>
   </footer>

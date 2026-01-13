@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
+import { siteName } from '../data/siteData';
 
 const Topbar = ({ whatsappLink }) => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -8,7 +9,7 @@ const Topbar = ({ whatsappLink }) => {
     <header className="topbar">
       <div className="topbar-row">
         <Link className="logo" to="/" onClick={() => setMenuOpen(false)}>
-          Tafheem-E-Quran
+          <img src={`${process.env.PUBLIC_URL}/images/titallogo.jpeg`} alt={siteName} />
         </Link>
         <button
           type="button"

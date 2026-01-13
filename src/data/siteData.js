@@ -1,3 +1,5 @@
+export const siteName = 'Tafheem-E-Quran';
+
 export const courses = [
   {
     title: 'Qaida',
